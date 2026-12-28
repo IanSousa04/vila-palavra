@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Vila Palavra",
+  "short_name": "Vila Palavra",
+  "description": "Uma vila que cresce com o que você pede ao seu agente.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "background_color": "#16302f",
+  "theme_color": "#16302f",
+  "categories": ["games"],
+  "icons": [
+    { "src": "icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icone-cheio-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
