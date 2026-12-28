@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;self&#39;; style-src &#39;self&#39;; img-src data:; connect-src https://kssznzgqavpjyiaibldt.supabase.co; base-uri &#39;none&#39;; form-action &#39;none&#39;">
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Vila Palavra: autorizar agente</title>
+    <link rel="icon" href="data:," />
+    <script type="module" crossorigin src="./assets/autorizar-CbbT7Hry.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/estilo-CFrfMfTN.js">
+    <link rel="modulepreload" crossorigin href="./assets/supabase-CZ5XZhZG.js">
+    <link rel="stylesheet" crossorigin href="./assets/estilo-kfMy9581.css">
+  </head>
+  <body class="pagina">
+    <main>
+      <p class="marca">Vila Palavra</p>
+      <h1 id="titulo" tabindex="-1">Autorizar agente</h1>
+      <p id="aviso" role="status">Carregando…</p>
+      <form id="login" class="campos" hidden>
+        <label>E-mail <input id="email" type="email" autocomplete="username" required /></label>
+        <label>Senha <input id="senha" type="password" autocomplete="current-password" required /></label>
+        <button type="submit" class="principal">Entrar</button>
+      </form>
+      <section id="consentir" hidden>
+        <dl>
+          <dt>Aplicativo</dt>
+          <dd id="cliente"></dd>
+          <dt>Volta para</dt>
+          <dd id="destino"></dd>
+          <dt>Sua conta</dt>
+          <dd id="dono"></dd>
+        </dl>
+        <p>
+          Este aplicativo poderá ver e mudar a sua cidade. O nome acima é informado por ele: autorize só se
+          você começou esta conexão e reconhece o endereço.
+        </p>
+        <div class="acoes">
+          <button id="autorizar" class="principal">Autorizar</button>
+          <button id="recusar" class="chip">Recusar</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Vila Palavra</title>
+    <link rel="icon" href="data:," />
+    <script type="module" crossorigin src="./assets/index-BmMQi088.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/estilo-CFrfMfTN.js">
+    <link rel="stylesheet" crossorigin href="./assets/estilo-kfMy9581.css">
+  </head>
+  <body>
+    <div id="app">
+      <main id="palco">
+        <canvas
+          id="mapa"
+          aria-label="Mapa da cidade. Arraste para mover, role ou use pinça para aproximar, toque para marcar um lugar."
+        ></canvas>
+        <div id="topo">
+          <div id="ind" class="placa" aria-label="Indicadores da cidade"></div>
+          <div id="vel" class="placa" role="group" aria-label="Velocidade">
+            <button data-v="0" aria-label="Pausar">❚❚</button><button data-v="1">1×</button
+            ><button data-v="3">3×</button><button data-v="8">8×</button>
+          </div>
+        </div>
+        <div id="zoom" class="placa">
+          <button data-z="1.3" aria-label="Aproximar">＋</button
+          ><button data-z=".77" aria-label="Afastar">－</button
+          ><button data-z="0" aria-label="Ir para o centro da cidade">⌂</button>
+        </div>
+        <div id="ficha" class="placa" hidden></div>
+      </main>
+      <aside id="lado">
+        <div id="abas" role="tablist">
+          <button role="tab" data-a="agente">Agente</button>
+          <button role="tab" data-a="tarefas">Tarefas</button>
+          <button role="tab" data-a="gente">Cidade</button>
+          <button role="tab" data-a="historia">História</button>
+          <button id="recolhe" aria-label="Recolher ou abrir o painel">▾</button>
+        </div>
+        <div id="ligacao" role="status"></div>
+        <div id="nuvem" hidden>
+          <i class="luz"></i><span role="status"></span><button class="chip">Entrar</button>
+        </div>
+        <div class="aba" id="a-agente" aria-live="polite"></div>
+        <div class="aba" id="a-tarefas" hidden></div>
+        <div class="aba" id="a-gente" hidden></div>
+        <div class="aba" id="a-historia" hidden></div>
+        <details id="manual">
+          <summary>Enviar comando manualmente</summary>
+          <form id="form">
+            <textarea id="txt" aria-label="Comando em JSON" rows="5" spellcheck="false">
+{"acao": "construir", "modelo": "casa", "cor": "azul"}</textarea>
+            <button>Executar</button>
+          </form>
+          <pre id="saida" aria-live="polite"></pre>
+        </details>
+      </aside>
+    </div>
+    <dialog id="entrar" aria-labelledby="entrar-t">
+      <h2 id="entrar-t">Jogar na nuvem</h2>
+      <p>
+        Agentes de fora deste computador poderão construir na sua cidade. Se a conta ainda não tem cidade, a
+        deste navegador vai para ela.
+      </p>
+      <form class="campos">
+        <label>E-mail <input id="email" type="email" autocomplete="username" required /></label>
+        <label>Senha <input id="senha" type="password" autocomplete="current-password" required /></label>
+        <p id="entrar-aviso" role="status"></p>
+        <div class="acoes">
+          <button type="submit" class="principal">Entrar</button>
+          <button type="button" class="chip" id="entrar-cancelar">Cancelar</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="conta-aviso" aria-labelledby="conta-aviso-t">
+      <h2 id="conta-aviso-t"></h2>
+      <p></p>
+      <div class="acoes">
+        <button class="principal" id="conta-tentar"></button>
+        <button class="chip" id="conta-sair">Sair da conta</button>
+      </div>
+    </dialog>
+    <dialog id="ocupado" aria-labelledby="ocupado-t">
+      <h2 id="ocupado-t">A cidade está aberta em outra aba</h2>
+      <p>Só uma aba joga por vez, para uma não apagar o que a outra construiu.</p>
+      <button id="usar" class="principal">Jogar nesta aba</button>
+    </dialog>
+
+  </body>
+</html>
